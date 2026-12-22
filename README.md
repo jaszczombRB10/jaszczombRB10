@@ -26,7 +26,7 @@ I focus on **GIS development, spatial data analysis, and Earth Observation (SAR 
 - **[Geoportal Lotniczy Polski (`geoportal_kj`)](https://github.com/jaszczombRB10/geoportal_kj)** — Interactive **Leaflet.js** Web GIS mapping commercial, aeroclub, and historic airfields across Poland (GeoJSON layers, 4 basemaps, measurement & OSM tools).
 - **[OpenStreetMap Polska — Castles & Fortified Manors](https://github.com/jaszczombRB10/osm-polska-castles-summary)** — Contributed within a ~20-person team on a Polish Ministry of Sport and Tourism public spatial project covering **9,000+ historic sites** (QGIS, WMS/WMTS, LiDAR/ISOK, JOSM, Wikidata/Wikipedia linking).
 - **[Cadastral Contour Validator (`kataster-zadanie1`)](https://github.com/jaszczombRB10/kataster-zadanie1)** — Python, Streamlit & Plotly validator for EWMAPA `OFU-OZU-OZK` cadastral contours (Warsaw University of Technology).
-- **Custom GIS Application (Java)** — Built from scratch in a 5-person team at KTH Royal Institute of Technology (no external GIS engines; repository upload in progress).
+- **[Procedural Terrain GIS (`custom-gis-java`)](https://github.com/jaszczombRB10/custom-gis-java)** — Desktop GIS & procedural terrain generator built from scratch in **Java 21 (Swing)** in a 5-person team at KTH (Perlin noise, D8 flow-accumulation rivers, roughness, aspect, contours, ESRI ASCII Grid `.asc` export).
 
 ---
 
